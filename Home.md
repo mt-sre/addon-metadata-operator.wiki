@@ -6,4 +6,4 @@ This wiki hosts documentation for those static checks, similar to other popular 
 - [ShellCheck](https://github.com/koalaman/shellcheck/wiki/)
 - [Hadolint](https://github.com/hadolint/hadolint/wiki)
 
-Copy the [Template]() and give it the `AM` prefix and a number `AM0001`.
+Copy the [Template](https://github.com/mt-sre/addon-metadata-operator/wiki/Template) and give it the `AM` prefix and a number `AM0001`.
