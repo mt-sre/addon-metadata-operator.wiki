@@ -1,52 +1,36 @@
-## (Message goes here, use `code` and *foo* wisely)
+## [validator_name](url_to_implementation_in_pkg_validators)
 
 ### Problematic configuration:
 
-**Addon metadata and imageset**
+**1. Scenario one**
 
 ```yaml
-# <filename1.yaml>
+# addon.yaml
 # Simple example of problematic configuration
 
 # <filename2.yaml>
 # ...
 ```
 
-**Bundles**
+Quick explanation of why this is invalid.
 
-```yaml
-# <filename1.yaml>
-# Simple example of problematic configuration
+**2. Scenario two**
 
-# <filename2.yaml>
-# ...
-```
+...
 
 ### Correct configuration:
 
-**Addon metadata and imageset**
-
 ```yaml
-# <filename1.yaml>
+# addon.yaml
 # Simple example of problematic configuration
 
 # <filename2.yaml>
 # ...
 ```
 
-**Bundles**
-
-```yaml
-# <filename1.yaml>
-# Simple example of problematic configuration
-
-# <filename2.yaml>
-# ...
-```
-
-### Rationale:
-
-(An explanation of why the configuration is problematic and how the correct configuration is an improvement)
+- [x] Check one
+- [x] Check two
+- [x] ...
 
 ### Exceptions:
 
