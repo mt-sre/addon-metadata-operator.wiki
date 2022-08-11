@@ -1,5 +1,7 @@
 ## [verify_secrets](https://github.com/mt-sre/addon-metadata-operator/blob/master/pkg/validator/am0014/verify_secrets.go)
 
+> NOTICE: This validator has been disabled and is only documented here for historical purposes.
+
 ### Problematic configuration:
 
 **1. `secrets` in addon.yaml doesn't exist in app-interface's `saas-mt-SelectorSyncSet.yaml`**
